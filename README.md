@@ -1,8 +1,8 @@
 <h1 align="center">Keugene</h1>
 
 <p align="center">
-  <a href="https://keugenelee.com"><img src="https://img.shields.io/badge/keugenelee.com-18181B?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" height="24"/></a>
-  <a href="https://linkedin.com/in/keugene-lee-286246268"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="24"/></a>
+  <a href="https://keugenelee.com"><img src="https://img.shields.io/badge/keugenelee.com-18181B?style=flat-square" alt="Website" height="24"/></a>
+  <a href="https://linkedin.com/in/keugene-lee-286246268"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" height="24"/></a>
 </p>
 
 ---
