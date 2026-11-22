@@ -1,8 +1,7 @@
 <h1 align="center">Keugene</h1>
 
 <p align="center">
-  <a href="https://keugenelee.com"><img src="https://img.shields.io/badge/Portfolio-keugenelee.com-000000?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/keugene-lee-286246268"><img src="https://img.shields.io/badge/LinkedIn-Keugene_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://keugenelee.com">keugenelee.com</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/keugene-lee-286246268">LinkedIn</a>
 </p>
 
 ---
