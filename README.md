@@ -1,8 +1,9 @@
 <h1 align="center">Keugene</h1>
 
 <p align="center">
-  <a href="https://keugenelee.com"><img src="https://img.shields.io/badge/keugenelee.com-18181B?style=flat-square" alt="Website" height="24"/></a>
-  <a href="https://linkedin.com/in/keugene-lee-286246268"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" height="24"/></a>
+  <a href="https://keugenelee.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg"><img src="assets/site-light.svg" alt="keugenelee.com" height="36"></picture></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/keugene-lee-286246268"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" height="36"></picture></a>
 </p>
 
 ---
@@ -13,7 +14,7 @@
 |---|---|---|
 | **[Understudy](https://understudy.live)** | Fully autonomous AI job applier. It searches a database of 400,000+ saved job openings and applies only to roles posted in the past 7 days, around the clock, straight from your own browser. It connects to your email to handle verification codes, Workday account creation and other multi-step portals end to end. | Live · 140 users · 7,000+ applications sent |
 | **[Deck](https://github.com/Keugene11/deck)** | A desktop app for running multiple Claude Code agents in parallel, each in its own real terminal. Status markers show which agents are working, done or waiting on you. | Electron · open source |
-| **[Watcher](https://keugenelee.com/watcher-demo.mp4)** | A productivity tracker for your PC. It logs which app you're in every 3 seconds and takes a screenshot every 30 seconds. Every 10 minutes Claude reviews the screenshots and gives you specific advice on how to be more productive. It tracks your screen time by app and gives you a focus score, deep-work blocks, a 7-day trend and a daily debrief. | Windows + phone dashboard · [demo](https://keugenelee.com/watcher-demo.mp4) |
+| **[Watcher](https://keugenelee.com/#watcher)** | A productivity tracker for your PC. It logs which app you're in every 3 seconds and takes a screenshot every 30 seconds. Every 10 minutes Claude reviews the screenshots and gives you specific advice on how to be more productive. It tracks your screen time by app and gives you a focus score, deep-work blocks, a 7-day trend and a daily debrief. | Windows + phone dashboard · [demo](https://keugenelee.com/watcher-demo.mp4) |
 | **[Tarrow](https://tarrow.vercel.app)** | "Claude Code for your life." You tell Tarrow your short-term and long-term life goals, and it helps you reach them. | Live · web |
 
 ### More projects
