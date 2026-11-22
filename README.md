@@ -1,32 +1,26 @@
-<div align="center">
+<h1 align="center">Keugene</h1>
 
-# Keugene Lee
-
-**Software engineer building AI-powered products. I ship fast — idea to App Store, end to end.**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-2ea44f?style=flat-square)](https://personalwebsite-rho-ten.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/keugene-lee-286246268/)
-[![Wingmate](https://img.shields.io/badge/Wingmate-live_on_iOS_%26_Android-black?style=flat-square&logo=apple)](https://wingmate.live)
-
-</div>
+<p align="center">
+  <a href="https://keugenelee.com"><img src="https://img.shields.io/badge/Portfolio-keugenelee.com-000000?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/keugene-lee-286246268"><img src="https://img.shields.io/badge/LinkedIn-Keugene_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
 ---
 
-**7 shipped products** · Wingmate live on the **App Store & Google Play** with **$250+ in subscription revenue** · full release pipelines (Fastlane · GitHub Actions · App Store Connect API)
+### Projects
 
-## Selected work
-
-| Project | What it is | Stack |
+| Project | What it is | Status |
 |---|---|---|
-| [**Wingmate**](https://github.com/Keugene11/Wingmate) | Social-confidence app **live on iOS & Android** — $250+ subscription revenue, RevenueCat + Stripe billing, webhook-driven entitlements | Next.js · TypeScript · Claude API · Capacitor |
-| [**SoundSense**](https://github.com/Keugene11/SoundSense) | AI music discovery — Claude builds playlists with explanations, every track cross-verified on YouTube/Last.fm | Next.js · TypeScript · Claude API · Supabase |
-| [**StonyLoop**](https://github.com/Keugene11/stonyloop) | Social network for Stony Brook students, 50+ registered users — security enforced in Postgres row-level security | Next.js · React · Supabase |
-| [**Daily**](https://github.com/Keugene11/daily) | AI day planner — parallel tool calls, live SSE streaming, Stripe subscriptions | React · Express · TypeScript · Claude API |
+| **[Understudy](https://understudy.live)** | Fully autonomous AI job applier. It searches a database of 400,000+ saved job openings and applies only to roles posted in the past 7 days, around the clock, straight from your own browser. It connects to your email to handle verification codes, Workday account creation and other multi-step portals end to end. | Live · 140 users · 7,000+ applications sent |
+| **[Deck](https://github.com/Keugene11/deck)** | A desktop app for running multiple Claude Code agents in parallel, each in its own real terminal. Status markers show which agents are working, done or waiting on you. | Electron · open source |
+| **[Watcher](https://keugenelee.com/watcher-demo.mp4)** | A productivity tracker for your PC. It logs which app you're in every 3 seconds and takes a screenshot every 30 seconds. Every 10 minutes Claude reviews the screenshots and gives you specific advice on how to be more productive. It tracks your screen time by app and gives you a focus score, deep-work blocks, a 7-day trend and a daily debrief. | Windows + phone dashboard · [demo](https://keugenelee.com/watcher-demo.mp4) |
+| **[Tarrow](https://tarrow.vercel.app)** | "Claude Code for your life." You tell Tarrow your short-term and long-term life goals, and it helps you reach them. | Live · web |
 
-## How I work
+### More projects
 
-- TypeScript everywhere — Next.js/React frontends, Node/Postgres backends
-- Claude Code power user: production features in hours, not weeks
-- I own the whole pipeline: auth, billing, app-store releases, CI/CD, analytics
-
-📫 **Open to freelance builds and full-time roles** — reach me on [LinkedIn](https://www.linkedin.com/in/keugene-lee-286246268/) or through my [portfolio](https://personalwebsite-rho-ten.vercel.app)
+- **Otto**: an always-on-top Windows desktop assistant with screen vision, computer use and on-device Whisper voice
+- **Rabona**: a friends-only social network
+- **[SoundSense](https://soundsense.vercel.app)**: enter a song you like and get an AI-built playlist that explains each pick
+- **[Daily](https://getdaily.live)**: turns a city and a budget into a full day plan with real venues and prices
+- **Benefits Finder**
+- **Manual Support Agent**
