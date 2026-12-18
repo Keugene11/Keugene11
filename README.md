@@ -30,4 +30,3 @@
 - **[Rabona](https://github.com/Keugene11/rabona)**: a friends-only social network
 - **[SoundSense](https://soundsense.vercel.app)**: enter a song you like and get an AI-built playlist that explains each pick
 - **[Daily](https://getdaily.live)**: turns a city and a budget into a full day plan with real venues and prices
-- **[StonyLoop](https://github.com/Keugene11/stonyloop)**: social network for Stony Brook students
