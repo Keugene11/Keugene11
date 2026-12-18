@@ -10,18 +10,24 @@
 
 ### Projects
 
-| Project | What it is | Status |
+| Project | What it is | Links |
 |---|---|---|
-| **[Understudy](https://understudy.live)** | Fully autonomous AI job applier. It searches a database of 400,000+ saved job openings and applies only to roles posted in the past 7 days, around the clock, straight from your own browser. It connects to your email to handle verification codes, Workday account creation and other multi-step portals end to end. | Live · 140 users · 7,000+ applications sent |
-| **[Deck](https://github.com/Keugene11/deck)** | A desktop app for running multiple Claude Code agents in parallel, each in its own real terminal. Status markers show which agents are working, done or waiting on you. | Electron · open source |
-| **[Watcher](https://keugenelee.com/#watcher)** | A productivity tracker for your PC. It logs which app you're in every 3 seconds and takes a screenshot every 30 seconds. Every 10 minutes Claude reviews the screenshots and gives you specific advice on how to be more productive. It tracks your screen time by app and gives you a focus score, deep-work blocks, a 7-day trend and a daily debrief. | Windows + phone dashboard · [demo](https://keugenelee.com/watcher-demo.mp4) |
-| **[Tarrow](https://tarrow.vercel.app)** | "Claude Code for your life." You tell Tarrow your short-term and long-term life goals, and it helps you reach them. | Live · web |
+| **[Understudy](https://understudy.live)** | Built a fully autonomous job applier that requires no human input. It finds roles that fit you, answers every question, and submits the application itself, straight from your browser through a Chrome extension. 140 users and 8,000+ applications sent. | [understudy.live](https://understudy.live) · [overview](https://github.com/Keugene11/understudy-showcase) |
+| **[Tarrow](https://tarrow.vercel.app)** | An AI assistant that interviews you about your goals and gives you life advice to help you reach your goals. UI inspired by Claude Code in the terminal. | [tarrow.vercel.app](https://tarrow.vercel.app) · [code](https://github.com/Keugene11/tarrow) |
+| **[Deck](https://github.com/Keugene11/deck)** | Runs multiple Claude Code sessions in the terminal, in parallel: every project on the left, its agents as tabs on top, and a preview on the right to see what you're building. | [code](https://github.com/Keugene11/deck) |
+| **[Claude clone](https://claude-clone-demo.vercel.app/chat.html)** | A 1-1 clone of Claude, including landing pages, the Claude Chat, etc. My own Claude and Claude Code in one web app, running on my Claude plan instead of an API key. | [demo](https://claude-clone-demo.vercel.app/chat.html) |
+| **[FounderTube](https://foundertube-hazel.vercel.app)** | YouTube clone focused on startup and founder content, heavily inspired by Andrej Karpathy's HackerTube: only videos that real people recommended on Hacker News. | [site](https://foundertube-hazel.vercel.app) · [code](https://github.com/Keugene11/foundertube) |
+| **[Watcher](https://watcher-rose.vercel.app)** | Watches your screen 24/7 by taking screenshots every 30s and noting which application you're on every 3s, and lets AI analyze it, give detailed screen time information, etc. | [site](https://watcher-rose.vercel.app) · [code](https://github.com/Keugene11/watcher) |
+| **[Paper Alpha](https://paper-alpha-ten.vercel.app)** | Sixteen paper stock funds representing various strategies and given $100,000 to trade. | [funds](https://paper-alpha-ten.vercel.app) · [code](https://github.com/Keugene11/paper-alpha) |
+| **[AI Buildout Watchlist](https://salp-watch-public.vercel.app)** | Live stock prices of top AI stocks listed in Situational Awareness. | [live prices](https://salp-watch-public.vercel.app) |
+| **[Bookshelf](https://bookshelf-demo-ten.vercel.app)** | An ebook library that automatically saves the page of books I read. | [my shelf](https://bookshelf-demo-ten.vercel.app) |
 
 ### More projects
 
-- **Otto**: an always-on-top Windows desktop assistant with screen vision, computer use and on-device Whisper voice
-- **Rabona**: a friends-only social network
+- **[Otto](https://github.com/Keugene11/cluely)**: an always-on-top Windows desktop assistant with screen vision, computer use and on-device Whisper voice
+- **[Gotham](https://gotham-nyc.vercel.app)**: New York City as a strategy game, built from 15+ real public datasets
+- **[Gridlock](https://gridlock-nyc.vercel.app)**: an open-world driving game in a 1:1 Manhattan built from NYC open data
+- **[Rabona](https://github.com/Keugene11/rabona)**: a friends-only social network
 - **[SoundSense](https://soundsense.vercel.app)**: enter a song you like and get an AI-built playlist that explains each pick
 - **[Daily](https://getdaily.live)**: turns a city and a budget into a full day plan with real venues and prices
-- **Benefits Finder**
-- **Manual Support Agent**
+- **[StonyLoop](https://github.com/Keugene11/stonyloop)**: social network for Stony Brook students
